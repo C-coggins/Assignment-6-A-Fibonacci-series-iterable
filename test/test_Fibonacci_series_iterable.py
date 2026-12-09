@@ -19,5 +19,8 @@ def test_zero_passed():                     # test for pass in '0'
 def test_one_passed():                     # test for pass in '1'
     assert list(Fibonacci(1)) == [0,1]        # assert returned list is [0,1]
 
-def test_one_passed():                     # test for pass in '2'
+def test_two_passed():                     # test for pass in '2'
     assert list(Fibonacci(2)) == [0,1,1]        # assert returned list is [0,1,1]
+
+def test_four_passed():                     # test for pass in '4'
+    assert list(Fibonacci(4)) == [0,1,1,2,3]        # assert returned list is [0,1,1,2,3]

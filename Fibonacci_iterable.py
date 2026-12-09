@@ -34,8 +34,8 @@ class Fibonacci():
 
 # main section of code
 def main():
-    fib = iter(Fibonacci(2))            #call the Fibonacci itnerator
-    print(list(fib))                    #Print the Fibonacci series as a list
+    fibonacci1 = iter(Fibonacci(4))            #call the Fibonacci itnerator
+    print(list(fibonacci1))                    #Print the Fibonacci series as a list
 
 if __name__ == '__main__':
     main()
