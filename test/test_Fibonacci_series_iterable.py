@@ -28,3 +28,5 @@ def test_4_passed():                     # test for pass in '4'
 def test_10_passed():                   # test for pass in '10'
     assert list(Fibonacci(10)) == [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]  # assert returned list is [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
 
+def test_neg_passed():                     # test for pass in 'negative'
+    assert list(Fibonacci(-2)) == []        # assert returned list is empty[]
