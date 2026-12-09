@@ -13,14 +13,18 @@ def test_valid_numeric_passed():            #test for type error
     with pytest.raises(TypeError):
         Fibonacci('10')                     # pass in a string
 
-def test_zero_passed():                     # test for pass in '0'
+def test_0_passed():                     # test for pass in '0'
     assert list(Fibonacci(0)) == [0]        # assert returned list is [0]
 
-def test_one_passed():                     # test for pass in '1'
+def test_1_passed():                     # test for pass in '1'
     assert list(Fibonacci(1)) == [0,1]        # assert returned list is [0,1]
 
-def test_two_passed():                     # test for pass in '2'
+def test_2_passed():                     # test for pass in '2'
     assert list(Fibonacci(2)) == [0,1,1]        # assert returned list is [0,1,1]
 
-def test_four_passed():                     # test for pass in '4'
+def test_4_passed():                     # test for pass in '4'
     assert list(Fibonacci(4)) == [0,1,1,2,3]        # assert returned list is [0,1,1,2,3]
+
+def test_10_passed():                   # test for pass in '10'
+    assert list(Fibonacci(10)) == [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]  # assert returned list is [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
+
