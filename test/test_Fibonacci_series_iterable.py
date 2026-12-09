@@ -9,6 +9,10 @@ this file contains all the Pytest testing functions to implement Test Driven Des
 from Fibonacci_iterable import Fibonacci
 import pytest
 
-def test_valid_numeric_passed():
+def test_valid_numeric_passed():            #test for type error
     with pytest.raises(TypeError):
-        Fibonacci('10')
+        Fibonacci('10')                     # pass in a string
+
+def test_zero_passed():                     # test for pass in '0'
+    assert list(Fibonacci(0)) == [0]        # assert returned list is [0]
+
